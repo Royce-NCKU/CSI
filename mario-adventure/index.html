@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mario Adventure | Antigravity Edition</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="game-container">
+        <div id="ui-overlay">
+            <div class="score-card">
+                <span class="label">SCORE:</span>
+                <span id="score">000000</span>
+            </div>
+            <div class="lives-card">
+                <span class="label">LIVES:</span>
+                <span id="lives">×3</span>
+            </div>
+        </div>
+        
+        <canvas id="game-canvas"></canvas>
+
+        <div id="start-screen" class="overlay">
+            <h1 class="game-title">MARIO ADVENTURE</h1>
+            <p class="subtitle">Powered by Antigravity</p>
+            <button id="start-btn">開始遊戲</button>
+            <div class="controls-hint">
+                <p>WASD 或 方向鍵 移動</p>
+                <p>空白鍵 跳躍</p>
+            </div>
+        </div>
+
+        <div id="game-over-screen" class="overlay hidden">
+            <h1 class="status-title">GAME OVER</h1>
+            <button id="restart-btn">再試一次</button>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
